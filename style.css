@@ -1228,3 +1228,7 @@ textarea:focus-visible {
     white-space: nowrap;
     border: 0;
 }
+
+.about-hero h2 {
+    line-height: 1.30; 
+}
