@@ -1,0 +1,14 @@
+{
+  "name": "TAXPRO – Dịch vụ kế toán & thuế",
+  "short_name": "TAXPRO",
+  "description": "Dịch vụ kế toán, thuế, thành lập doanh nghiệp và tư vấn tài chính.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#fffaf1",
+  "theme_color": "#c49a45",
+  "icons": [
+    { "src": "assets/favicon-32x32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "assets/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

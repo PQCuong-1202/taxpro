@@ -1,0 +1,48 @@
+<footer class="footer" role="contentinfo">
+    <div class="container footer-grid">
+        <div>
+            <a href="index.html" aria-label="TAXPRO - Trang chủ">
+                <img alt="TAXPRO logo" src="assets/logo.png">
+            </a>
+            <p>Giải pháp kế toán thông minh cho doanh nghiệp Việt Nam</p>
+        </div>
+
+        <nav aria-label="Dịch vụ TAXPRO">
+            <strong>Dịch vụ</strong>
+            <a href="thanh-lap-doanh-nghiep.html">Thành lập doanh nghiệp</a>
+            <a href="thanh-lap-ho-kinh-doanh.html">Thành lập hộ kinh doanh</a>
+            <a href="hoa-don-dien-tu.html">Hóa đơn điện tử</a>
+            <a href="so-sach-ho-kinh-doanh.html">Sổ sách hộ kinh doanh</a>
+            <a href="so-sach-doanh-nghiep.html">Sổ sách doanh nghiệp</a>
+            <a href="bhxh-doanh-nghiep.html">BHXH doanh nghiệp</a>
+            <a href="bhxh-ho-kinh-doanh.html">BHXH hộ kinh doanh</a>
+            <a href="tu-van-tai-chinh.html">Tư vấn tài chính</a>
+        </nav>
+
+        <address>
+            <strong>Thông tin liên hệ</strong>
+            <p>
+                <a href="tel:0966292923" aria-label="Gọi điện hotline TAXPRO">Hotline: 0966 292 923</a>
+            </p>
+            <p>
+                <a href="mailto:contact@taxpro.vn" aria-label="Email TAXPRO">contact@taxpro.vn</a>
+            </p>
+            <p>
+                <a href="https://zalo.me/0966292923" target="_blank" rel="noopener noreferrer" aria-label="Zalo TAXPRO (mở tab mới)">
+                    Zalo: 0966 292 923
+                </a>
+            </p>
+        </address>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container">
+            <p>&copy; <span id="footer-year"></span> TAXPRO. Mọi quyền được bảo lưu.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const el = document.getElementById('footer-year');
+    if (el) el.textContent = new Date().getFullYear();
+</script>
